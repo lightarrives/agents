@@ -28,7 +28,7 @@ def main():
  data['data']['total']=len(seen)
  stage=ROOT/'_site.next';shutil.rmtree(stage,ignore_errors=True);stage.mkdir();shutil.copytree(ROOT/'assets',stage/'assets');(stage/'catalog/v1').mkdir(parents=True)
  (stage/'catalog/v1/employees.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
- (stage/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>知办AI 数字员工</title><h1>知办AI 官方数字员工</h1>');(stage/'.nojekyll').touch()
+ (stage/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>ReadyAgent 数字员工</title><h1>ReadyAgent 官方数字员工</h1>');(stage/'.nojekyll').touch()
  if args.check:shutil.rmtree(stage)
  else:shutil.rmtree(ROOT/'_site',ignore_errors=True);stage.rename(ROOT/'_site')
  print('Validated',len(seen),'employees and cross-repository skill references')
