@@ -21,7 +21,7 @@ jobs:
           python-version: '3.12'
       - uses: actions/configure-pages@v5
       - name: Read skill source registry
-        run: curl --fail --silent --show-error --retry 3 https://raw.githubusercontent.com/zbwork/skills/main/catalog/v1/skills.json -o /tmp/skills.json
+        run: curl --fail --silent --show-error --retry 3 https://raw.githubusercontent.com/lightarrives/skills/main/catalog/v1/skills.json -o /tmp/skills.json
       - run: python3 scripts/build.py --skills-catalog /tmp/skills.json
       - uses: actions/upload-pages-artifact@v4
         with:

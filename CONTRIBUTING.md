@@ -1,21 +1,21 @@
 # 贡献指南
 
-欢迎为知办AI社区贡献数字员工人设、完善角色示例、修复技能引用或改进文档。角色定义在本仓库维护，可复用技能在 [zbwork/skills](https://github.com/zbwork/skills) 维护。
+欢迎为ReadyAgent社区贡献数字员工人设、完善角色示例、修复技能引用或改进文档。角色定义在本仓库维护，可复用技能在 [lightarrives/skills](https://github.com/lightarrives/skills) 维护。
 
-新增角色或显著扩大已有角色的职责前，请先通过 [Issue](https://github.com/zbwork/agents/issues) 说明目标用户、任务、现有角色的缺口，以及计划复用的技能。小幅内容修正可以直接提 PR。
+新增角色或显著扩大已有角色的职责前，请先通过 [Issue](https://github.com/lightarrives/agents/issues) 说明目标用户、任务、现有角色的缺口，以及计划复用的技能。小幅内容修正可以直接提 PR。
 
 ## 本地准备与提交
 
 在 GitHub Fork 本仓库，将自己的 Fork 与官方技能库放在同级目录，使用 Python 3.12 进行校验：
 
 ```sh
-git clone https://github.com/zbwork/skills.git
+git clone https://github.com/lightarrives/skills.git
 git clone https://github.com/<你的账号>/agents.git
 cd agents
 git switch -c contribute/my-agent
 ```
 
-完成内容和元数据修改，运行下方检查，再通过自己的 Fork 向 `zbwork/agents` 的 `main` 提交 Pull Request。每个 PR 尽量围绕一个角色或一个明确问题。
+完成内容和元数据修改，运行下方检查，再通过自己的 Fork 向 `lightarrives/agents` 的 `main` 提交 Pull Request。每个 PR 尽量围绕一个角色或一个明确问题。
 
 ## 新增数字员工
 
@@ -61,8 +61,8 @@ UUID 可用 `python3 -c "import uuid; print(uuid.uuid4())"` 生成。图片摘�
 
 - 技能正文、脚本和模板留在 skills 仓库，不复制到角色目录。
 - 修改角色已有技能引用前，确认新的技能能覆盖人设中的使用方式和交付要求。
-- 没有合适技能时，先按 [技能贡献指南](https://github.com/zbwork/skills/blob/main/CONTRIBUTING.md) 提交技能，并在两个 PR 中互相关联。
-- 本地联调可以读取同级 skills 工作副本；远端 CI 使用 `zbwork/skills` 的 `main` 目录。因此必须先合并并发布技能，再合并和发布引用它的角色。
+- 没有合适技能时，先按 [技能贡献指南](https://github.com/lightarrives/skills/blob/main/CONTRIBUTING.md) 提交技能，并在两个 PR 中互相关联。
+- 本地联调可以读取同级 skills 工作副本；远端 CI 使用 `lightarrives/skills` 的 `main` 目录。因此必须先合并并发布技能，再合并和发布引用它的角色。
 - 不重建已发布的技能 UUID，也不为了让检查通过而临时删除真实依赖。
 
 ## 验证
